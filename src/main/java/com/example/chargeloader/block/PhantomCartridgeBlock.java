@@ -2,6 +2,7 @@ package com.example.chargeloader.block;
 
 import javax.annotation.Nullable;
 
+import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
@@ -72,7 +73,7 @@ public class PhantomCartridgeBlock extends BigCartridgeBlock {
 
     /** Nothing is ever dropped or handed back, however the cartridge leaves the barrel. */
     @Override
-    public ItemStack getExtractedItem(StructureBlockInfo info) {
+    public ItemStack getExtractedItem(StructureBlockInfo info, HolderLookup.Provider registries) {
         return ItemStack.EMPTY;
     }
 }
